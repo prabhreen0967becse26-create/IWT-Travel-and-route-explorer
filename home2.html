@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel & Route Explorer | Home</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Trebuchet MS', sans-serif;
+            background-color: #fff9fc;
+            color: #665477;
+        }
+
+        /* Navigation Bar */
+
+        .navbar {
+            background-color: #ffe3ef;
+            padding: 15px 35px;
+            box-shadow: 0 3px 12px rgba(200, 150, 180, 0.12);
+        }
+
+        .navbar-brand {
+            color: #d96d9c;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .navbar-brand:hover {
+            color: #b85b8c;
+        }
+
+        .nav-link {
+            color: #795d91;
+            font-weight: bold;
+            margin: 0 8px;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover {
+            color: #e47eae;
+        }
+
+        .nav-btn {
+            background-color: #e994b9;
+            color: white !important;
+            padding: 9px 20px;
+            border-radius: 20px;
+        }
+
+
+        .hero {
+            min-height: 540px;
+            background:
+            linear-gradient(rgba(75, 47, 90, 0.25), rgba(75, 47, 90, 0.35)),
+            url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1600');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .hero-content {
+            color: white;
+            max-width: 750px;
+        }
+
+        .hero-content h1 {
+            font-size: 55px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            font-size: 19px;
+            margin-bottom: 30px;
+        }
+
+        .hero-btn {
+            background-color: #ffb6d2;
+            color: #704c78;
+            padding: 13px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+            display: inline-block;
+        }
+
+        .hero-btn:hover {
+            background-color: #e6caff;
+            color: #704c78;
+            transform: translateY(-3px);
+        }
+
+    
+
+        .section-title {
+            text-align: center;
+            color: #9b70b8;
+            font-size: 34px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #a99bb2;
+            margin-bottom: 40px;
+        }
+
+        .section-padding {
+            padding: 65px 0;
+        }
+
+      
+        .destination-card {
+            border: none;
+            border-radius: 22px;
+            overflow: hidden;
+            background-color: white;
+            box-shadow: 0 5px 20px rgba(180, 140, 190, 0.12);
+            height: 100%;
+            transition: 0.3s;
+        }
+
+        .destination-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(180, 140, 190, 0.22);
+        }
+
+        .destination-card img {
+            height: 220px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .destination-card .card-body {
+            padding: 22px;
+        }
+
+        .destination-card h5 {
+            color: #a16db5;
+            font-weight: bold;
+        }
+
+        .destination-card p {
+            color: #95899d;
+            font-size: 14px;
+        }
+
+        .explore-link {
+            text-decoration: none;
+            color: #e47eae;
+            font-weight: bold;
+        }
+
+        .explore-link:hover {
+            color: #9b70b8;
+        }
+
+        .category-section {
+            background-color: #f0e9ff;
+        }
+
+        .category-box {
+            background-color: white;
+            padding: 30px 15px;
+            text-align: center;
+            border-radius: 20px;
+            height: 100%;
+            transition: 0.3s;
+        }
+
+        .category-box:hover {
+            background-color: #fff0f6;
+            transform: translateY(-5px);
+        }
+
+        .category-box .emoji {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .category-box h5 {
+            color: #916bb1;
+            font-weight: bold;
+        }
+
+        .category-box p {
+            color: #a99bb2;
+            font-size: 14px;
+        }
+
+      
+        .plan-section {
+            background-color: #fff0c9;
+            padding: 65px 20px;
+            text-align: center;
+        }
+
+        .plan-section h2 {
+            color: #a87991;
+            font-size: 34px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .plan-section p {
+            color: #9b8291;
+            margin-bottom: 25px;
+        }
+
+        .plan-btn {
+            background-color: #a78bd4;
+            color: white;
+            padding: 12px 28px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        .plan-btn:hover {
+            background-color: #8c70bd;
+            color: white;
+        }
+
+     
+
+        .why-box {
+            text-align: center;
+            padding: 25px 15px;
+        }
+
+        .why-box .emoji {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .why-box h5 {
+            color: #9b70b8;
+            font-weight: bold;
+        }
+
+        .why-box p {
+            color: #a99bb2;
+            font-size: 14px;
+        }
+
+       
+
+        footer {
+            background-color: #e6dcff;
+            padding: 40px 20px 20px;
+            color: #75618e;
+        }
+
+        footer h4 {
+            color: #916bb1;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        footer a {
+            color: #75618e;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 9px;
+        }
+
+        footer a:hover {
+            color: #e47eae;
+        }
+
+        .copyright {
+            border-top: 1px solid #d3c4eb;
+            text-align: center;
+            padding-top: 18px;
+            margin-top: 25px;
+            font-size: 13px;
+        }
+
+       
+
+        @media(max-width: 768px) {
+
+            .navbar {
+                padding: 12px 18px;
+            }
+
+            .hero {
+                min-height: 430px;
+            }
+
+            .hero-content h1 {
+                font-size: 36px;
+            }
+
+            .hero-content p {
+                font-size: 16px;
+            }
+
+            .section-title {
+                font-size: 28px;
+            }
+
+            .section-padding {
+                padding: 45px 0;
+            }
+        }
+
+    </style>
+    <link rel="icon" type="image/png" href="fevikon.png">
+</head>
+
+<body>
+
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="home.html">
+                🌸 Travel Explorer
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="destinations.html">Destinations</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="routes.html">Routes</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="plan-book.html">Plan & Book</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link nav-btn" href="index.html">Logout</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Explore The World With Us! 🌍</h1>
+
+            <p>
+                Discover beautiful destinations, explore hidden places
+                and make unforgettable travel memories.
+                Your next adventure starts here!
+            </p>
+
+            <a href="destinations.html" class="hero-btn">
+                Explore Destinations ✈️
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <section class="section-padding">
+
+        <div class="container">
+
+            <h2 class="section-title">Welcome, Travel Lovers! </h2>
+
+            <p class="section-subtitle">
+                Every destination has a story. Let's discover yours!
+            </p>
+
+            <div class="row justify-content-center">
+
+                <div class="col-md-9 text-center">
+
+                    <p style="line-height: 1.9; color:#95899d;">
+                        Travel & Route Explorer is your little guide to
+                        discovering the beauty of the world. From peaceful
+                        beaches and beautiful mountains to historical cities
+                        and exciting adventures, we bring amazing travel
+                        experiences together in one place.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="section-padding" style="background-color:#fff0f6;">
+
+        <div class="container">
+
+            <h2 class="section-title">Popular Destinations 🌷</h2>
+
+            <p class="section-subtitle">
+                Some beautiful places waiting for you to explore!
+            </p>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card destination-card">
+
+                        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=700"
+                            alt="Paris France">
+
+                        <div class="card-body">
+
+                            <h5>Paris, France 🇫🇷</h5>
+
+                            <p>
+                                Explore the city of love, beautiful streets
+                                and the famous Eiffel Tower.
+                            </p>
+
+                            <a href="destinations.html#paris" class="explore-link">
+                                Explore More →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card destination-card">
+
+                        <img src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=700"
+                            alt="Jaipur India">
+
+                        <div class="card-body">
+
+                            <h5>Jaipur, India 🇮🇳</h5>
+
+                            <p>
+                                Discover royal palaces, colourful markets
+                                and beautiful Rajasthani culture.
+                            </p>
+
+                            <a href="destinations.html#jaipur" class="explore-link">
+                                Explore More →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card destination-card">
+
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=700"
+                            alt="Bali Indonesia">
+
+                        <div class="card-body">
+
+                            <h5>Bali, Indonesia 🇮🇩</h5>
+
+                            <p>
+                                Enjoy tropical beaches, peaceful temples
+                                and beautiful natural scenery.
+                            </p>
+
+                            <a href="destinations.html#bali" class="explore-link">
+                                Explore More →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card destination-card">
+
+                        <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=700"
+                            alt="Manali India">
+
+                        <div class="card-body">
+
+                            <h5>Manali, India 🇮🇳</h5>
+
+                            <p>
+                                Experience beautiful mountains, snowy
+                                landscapes and peaceful valleys.
+                            </p>
+
+                            <a href="destinations.html#manali" class="explore-link">
+                                Explore More →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="text-center mt-5">
+
+                <a href="destinations.html" class="hero-btn">
+                    View All Destinations 🌍
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Travel Categories -->
+
+    <section class="section-padding category-section">
+
+        <div class="container">
+
+            <h2 class="section-title">Find Your Kind of Adventure! 💜</h2>
+
+            <p class="section-subtitle">
+                What kind of traveller are you?
+            </p>
+
+            <div class="row g-4">
+
+                <div class="col-6 col-md-3">
+
+                    <div class="category-box">
+
+                        <div class="emoji">🏔️</div>
+
+                        <h5>Mountains</h5>
+
+                        <p>Explore peaceful hills and snowy peaks.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-6 col-md-3">
+
+                    <div class="category-box">
+
+                        <div class="emoji">🏖️</div>
+
+                        <h5>Beaches</h5>
+
+                        <p>Enjoy sunny days and beautiful coastlines.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-6 col-md-3">
+
+                    <div class="category-box">
+
+                        <div class="emoji">🏰</div>
+
+                        <h5>Historical Places</h5>
+
+                        <p>Discover history, forts and monuments.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-6 col-md-3">
+
+                    <div class="category-box">
+
+                        <div class="emoji">🌆</div>
+
+                        <h5>City Life</h5>
+
+                        <p>Explore famous cities and local culture.</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Plan Your Trip -->
+
+    <section class="plan-section">
+
+        <div class="container">
+
+            <h2>Ready For Your Next Adventure? ✈️</h2>
+
+            <p>
+                Plan your dream vacation, explore travel routes
+                and find useful booking platforms.
+            </p>
+
+            <a href="plan-book.html" class="plan-btn">
+                Plan Your Trip 
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Why Choose Us -->
+
+    <section class="section-padding">
+
+        <div class="container">
+
+            <h2 class="section-title">Why Explore With Us? 🌸</h2>
+
+            <p class="section-subtitle">
+                Making your travel planning simple and exciting!
+            </p>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+
+                    <div class="why-box">
+
+                        <div class="emoji">🌍</div>
+
+                        <h5>Explore New Places</h5>
+
+                        <p>
+                            Discover beautiful destinations and
+                            interesting places around the world.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <div class="why-box">
+
+                        <div class="emoji">🗺️</div>
+
+                        <h5>Easy Route Planning</h5>
+
+                        <p>
+                            Find travel routes and useful information
+                            to plan your journeys.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <div class="why-box">
+
+                        <div class="emoji">🎒</div>
+
+                        <h5>Travel Resources</h5>
+
+                        <p>
+                            Find helpful travel tips and links to
+                            popular booking platforms.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+
+                    <h4>🌸 Travel Explorer</h4>
+
+                    <p>
+                        Explore the world, discover beautiful places
+                        and create memories that last forever!
+                    </p>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <h4>Quick Links</h4>
+
+                    <a href="home.html">Home</a>
+
+                    <a href="destinations.html">Destinations</a>
+
+                    <a href="routes.html">Routes</a>
+
+                    <a href="plan-book.html">Plan & Book</a>
+
+                    <a href="about.html">About Us</a>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <h4>Explore More</h4>
+
+                    <a href="https://www.makemytrip.com/">MakeMyTrip</a>
+
+                    <a href="https://www.redbus.in/">redBus</a>
+
+                    <a href="https://www.booking.com/">Booking.com</a>
+
+                    <a href="https://www.skyscanner.co.in/">Skyscanner</a>
+
+                </div>
+
+            </div>
+
+            <div class="copyright">
+
+                © 2026 Travel & Route Explorer | Made with Love 
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

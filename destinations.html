@@ -1,0 +1,149 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Destinations | Travel Explorer</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+:root{--pink:#FFD6E7;--lav:#DCCBFF;--yellow:#FFF0B8;--mint:#C9F0DF;--blue:#BDE5FF;--cream:#FFF9F1;--ink:#51465b}
+body{background:var(--cream);color:var(--ink);font-family:Arial,sans-serif}
+.navbar{background:var(--pink);padding:14px 0}
+.navbar-brand{font-weight:800;color:#754d70!important}
+.nav-link{color:#654d69!important;font-weight:600}
+.nav-link:hover{color:#c45d91!important}
+.hero{background:linear-gradient(120deg,rgba(45,35,65,.5),rgba(45,35,65,.12)),url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1600&q=85') center/cover;color:white;border-radius:26px;padding:85px 28px;margin:28px auto}
+.hero h1{font-size:clamp(2.2rem,5vw,4rem);font-weight:800}
+.section-title{font-weight:800;color:#795b83}
+.pill{display:inline-block;padding:7px 14px;border-radius:30px;background:var(--lav);font-size:.82rem;font-weight:700}
+.btn-cute{background:#e987b3;color:white;border:0;border-radius:30px;padding:11px 22px;font-weight:700}
+.btn-cute:hover{background:#d66f9e;color:white}
+.soft-card,.info-panel,.form-panel{background:white;border:0;border-radius:22px;padding:24px;box-shadow:0 8px 24px #64466418;height:100%}
+.soft-card img{height:190px;object-fit:cover;border-radius:15px}
+.form-control{border-radius:13px;padding:12px}
+.page-heading{padding:42px 0 20px}
+.destination-section{scroll-margin-top:20px;padding:30px 0;border-bottom:1px dashed #d8c5df}
+footer{background:#eadfff;margin-top:50px;padding:28px 0;color:#5b4d69}
+footer a{color:#654d69;text-decoration:none}
+@media(max-width:767px){.hero{padding:60px 20px}.navbar-nav{flex-direction:row;flex-wrap:wrap}.nav-link{font-size:.88rem;padding:4px 7px}}
+</style>
+<link rel="icon" type="image/png" href="fevikon.png">
+</head>
+<body>
+
+<nav class="navbar">
+<div class="container d-flex flex-wrap justify-content-between align-items-center">
+<a class="navbar-brand" href="home2.html">🌸 Travel Explorer</a>
+<div class="navbar-nav flex-row flex-wrap gap-3">
+<a class="nav-link" href="home2.html">Home</a>
+<a class="nav-link" href="destinations.html">Destinations</a>
+<a class="nav-link" href="routes.html">Routes</a>
+<a class="nav-link" href="plan-book.html">Plan &amp; Book</a>
+<a class="nav-link" href="about.html">About Us</a>
+<a class="nav-link" href="index.html">Logout</a>
+</div>
+</div>
+</nav>
+
+<main class="container">
+
+<div class="page-heading text-center">
+<span class="pill">THE WORLD IS WAITING</span>
+<h1 class="section-title display-5 mt-3">Destination diary 📍</h1>
+<p>Four lovely places to start planning your next adventure.</p>
+</div>
+
+<section id="paris" class="destination-section">
+<div class="row align-items-center g-4">
+<div class="col-lg-5">
+<img class="img-fluid rounded-4 w-100" style="height:280px;object-fit:cover" src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=900&q=80" alt="Paris">
+</div>
+<div class="col-lg-7">
+<span class="pill">France</span>
+<h2 class="section-title mt-2">Paris</h2>
+<p>Art, cafés, elegant architecture and iconic city streets.</p>
+<div class="row g-3">
+<div class="col-md-6"><div class="info-panel"><h6>🍽️ Food &amp; culture</h6><p>Croissants, baguettes, crêpes and classic French café culture.</p></div></div>
+<div class="col-md-6"><div class="info-panel"><h6>🌤️ Best time to visit</h6><p>Spring and autumn are popular for comfortable weather.</p></div></div>
+<div class="col-12"><div class="info-panel"><h6>📌 Places to explore</h6><p class="mb-0">Eiffel Tower, Louvre Museum, Montmartre and Seine riverbanks.</p></div></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="jaipur" class="destination-section">
+<div class="row align-items-center g-4">
+<div class="col-lg-5">
+<img class="img-fluid rounded-4 w-100" style="height:280px;object-fit:cover" src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=900&q=80" alt="Jaipur">
+</div>
+<div class="col-lg-7">
+<span class="pill">India</span>
+<h2 class="section-title mt-2">Jaipur</h2>
+<p>The Pink City is known for forts, palaces, craft markets and colourful streets.</p>
+<div class="row g-3">
+<div class="col-md-6"><div class="info-panel"><h6>🍽️ Food &amp; culture</h6><p>Dal baati churma, ghewar and Rajasthani thalis.</p></div></div>
+<div class="col-md-6"><div class="info-panel"><h6>🌤️ Best time to visit</h6><p>October to March is generally pleasant for sightseeing.</p></div></div>
+<div class="col-12"><div class="info-panel"><h6>📌 Places to explore</h6><p class="mb-0">Amber Fort, Hawa Mahal, City Palace and Jantar Mantar.</p></div></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="bali" class="destination-section">
+<div class="row align-items-center g-4">
+<div class="col-lg-5">
+<img class="img-fluid rounded-4 w-100" style="height:280px;object-fit:cover" src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=80" alt="Bali">
+</div>
+<div class="col-lg-7">
+<span class="pill">Indonesia</span>
+<h2 class="section-title mt-2">Bali</h2>
+<p>An island escape with beaches, temples, rice terraces and lush scenery.</p>
+<div class="row g-3">
+<div class="col-md-6"><div class="info-panel"><h6>🍽️ Food &amp; culture</h6><p>Nasi goreng, satay and tropical fruit.</p></div></div>
+<div class="col-md-6"><div class="info-panel"><h6>🌤️ Best time to visit</h6><p>April to October is generally the drier, popular travel period.</p></div></div>
+<div class="col-12"><div class="info-panel"><h6>📌 Places to explore</h6><p class="mb-0">Ubud, Uluwatu Temple, Tegallalang rice terraces and beaches.</p></div></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="manali" class="destination-section">
+<div class="row align-items-center g-4">
+<div class="col-lg-5">
+<img class="img-fluid rounded-4 w-100" style="height:280px;object-fit:cover" src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=900&q=80" alt="Manali">
+</div>
+<div class="col-lg-7">
+<span class="pill">Himachal Pradesh, India</span>
+<h2 class="section-title mt-2">Manali</h2>
+<p>A mountain town loved for scenic valleys, rivers and relaxed hill-station days.</p>
+<div class="row g-3">
+<div class="col-md-6"><div class="info-panel"><h6>🍽️ Food &amp; culture</h6><p>Siddu, trout dishes and Himachali food.</p></div></div>
+<div class="col-md-6"><div class="info-panel"><h6>🌤️ Best time to visit</h6><p>March to June for milder weather; winter for snow experiences.</p></div></div>
+<div class="col-12"><div class="info-panel"><h6>📌 Places to explore</h6><p class="mb-0">Hadimba Temple, Old Manali, Solang Valley and nearby villages.</p></div></div>
+</div>
+</div>
+</div>
+</section>
+
+<div class="text-center py-5">
+<a class="btn btn-cute" href="routes.html">See route ideas →</a>
+</div>
+
+</main>
+
+<footer>
+<div class="container text-center">
+<h5>🌷 Travel Explorer</h5>
+<p>Little trips, lovely memories.</p>
+<a href="home2.html">Home</a> ·
+<a href="destinations.html">Destinations</a> ·
+<a href="routes.html">Routes</a> ·
+<a href="plan-book.html">Plan &amp; Book</a> ·
+<a href="about.html">About</a>
+<small class="d-block mt-3">© 2026 Travel Explorer</small>
+</div>
+</footer>
+
+</body>
+</html>

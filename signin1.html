@@ -1,0 +1,83 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign Up | Travel Explorer</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+:root{--pink:#FFD6E7;--lav:#DCCBFF;--yellow:#FFF0B8;--mint:#C9F0DF;--blue:#BDE5FF;--cream:#FFF9F1;--ink:#51465b}
+body{background:var(--cream);color:var(--ink);font-family:Arial,sans-serif}
+.navbar{background:var(--pink);padding:14px 0}
+.navbar-brand{font-weight:800;color:#754d70!important}
+.nav-link{color:#654d69!important;font-weight:600}
+.nav-link:hover{color:#c45d91!important}
+.hero{background:linear-gradient(120deg,rgba(45,35,65,.5),rgba(45,35,65,.12)),url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1600&q=85') center/cover;color:white;border-radius:26px;padding:85px 28px;margin:28px auto}
+.hero h1{font-size:clamp(2.2rem,5vw,4rem);font-weight:800}
+.section-title{font-weight:800;color:#795b83}
+.pill{display:inline-block;padding:7px 14px;border-radius:30px;background:var(--lav);font-size:.82rem;font-weight:700}
+.btn-cute{background:#e987b3;color:white;border:0;border-radius:30px;padding:11px 22px;font-weight:700}
+.btn-cute:hover{background:#d66f9e;color:white}
+.soft-card,.info-panel,.form-panel{background:white;border:0;border-radius:22px;padding:24px;box-shadow:0 8px 24px #64466418;height:100%}
+.soft-card img{height:190px;object-fit:cover;border-radius:15px}
+.form-control{border-radius:13px;padding:12px}
+.page-heading{padding:42px 0 20px}
+.destination-section{scroll-margin-top:20px;padding:30px 0;border-bottom:1px dashed #d8c5df}
+footer{background:#eadfff;margin-top:50px;padding:28px 0;color:#5b4d69}
+footer a{color:#654d69;text-decoration:none}
+@media(max-width:767px){.hero{padding:60px 20px}.navbar-nav{flex-direction:row;flex-wrap:wrap}.nav-link{font-size:.88rem;padding:4px 7px}}
+</style>
+<link rel="icon" type="image/png" href="fevikon.png">
+</head>
+<body>
+
+<main class="container py-5">
+<div class="row justify-content-center">
+<div class="col-lg-7">
+<div class="form-panel">
+
+<div class="text-center">
+<span class="pill">JOIN THE JOURNEY</span>
+<h1 class="section-title mt-3">Create your travel account 🌷</h1>
+<p>Let's get your next adventure started.</p>
+</div>
+
+<form action="home2.html" method="get" class="mt-4">
+<div class="row g-3">
+
+<div class="col-md-6">
+<label class="form-label">Full name</label>
+<input class="form-control" required placeholder="Your name">
+</div>
+
+<div class="col-md-6">
+<label class="form-label">Email</label>
+<input class="form-control" type="email" required placeholder="you@example.com">
+</div>
+
+<div class="col-md-6">
+<label class="form-label">Password</label>
+<input class="form-control" type="password" required>
+</div>
+
+<div class="col-md-6">
+<label class="form-label">Confirm password</label>
+<input class="form-control" type="password" required>
+</div>
+
+</div>
+
+<button class="btn btn-cute w-100 mt-4">Create Account ✨</button>
+</form>
+
+<p class="text-center mt-3">Already registered? <a href="index.html">Login</a></p>
+<small class="text-secondary">Demo frontend only: account details are not saved.</small>
+
+</div>
+</div>
+</div>
+</main>
+
+</body>
+</html>
